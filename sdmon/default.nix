@@ -1,13 +1,13 @@
 { lib, stdenv, fetchFromGitHub, glibc ? null }:
 stdenv.mkDerivation rec {
   pname = "sdmon";
-  version = "0.9.0";
+  version = "8a70aed";
 
   src = fetchFromGitHub {
     owner = "Ognian";
     repo = "sdmon";
-    rev = "v${version}";
-    hash = "sha256-2I0fFHxhvO5jbMorOUOQl5jw9s/53s+tYNrer00FFhk=";
+    rev = "${version}";
+    hash = "sha256-GG8SebLdAjwX1YU0kbM1oa6rk/KRe8+5mscXWMrM84A=";
   };
 
   # Upstream links with -static; glibc keeps its static objects (libc.a,

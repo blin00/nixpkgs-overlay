@@ -21,7 +21,7 @@ with super;
   tor-monitor = callPackage (import ./tor-monitor) {};
   yopass = callPackage (import ./yopass) {};
 
-  aws-lc = super.aws-lc.overrideAttrs (finalAttrs: previousAttrs: {
+  aws-lc-me = super.aws-lc.overrideAttrs (finalAttrs: previousAttrs: {
     version = "5.12.0";
     src = fetchFromGitHub {
       owner = "aws";

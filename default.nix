@@ -17,6 +17,7 @@ with super;
   mlat-client = callPackage (import ./mlat-client) {};
   mlucas = callPackage (import ./mlucas) {};
   piaware = callPackage (import ./piaware) {};
+  sdmon = callPackage (import ./sdmon) {};
   tcllauncher = callPackage (import ./tcllauncher) {};
   tor-monitor = callPackage (import ./tor-monitor) {};
   yopass = callPackage (import ./yopass) {};

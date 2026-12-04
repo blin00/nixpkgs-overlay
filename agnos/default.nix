@@ -13,11 +13,11 @@ rustPlatform.buildRustPackage rec {
   src = fetchFromGitHub {
     owner = "blin00";
     repo = "agnos";
-    rev = "39dc00130462fdd358c3368d8a7a842902c2cee9";
-    hash = "sha256-DfqGCvZHO9POBY8qdYlbTfpu1HLeeYpxhTJJDWjTSHw=";
+    rev = "fcd7e1e4b8eee55a3d8ea0b5682ba70313116125";
+    hash = "sha256-P/nrv/67EbvWwnoMDTT3BDTzh/GDA70eS8W45W5Yj0A=";
   };
 
-  cargoHash = "sha256-yDpFz2GTg3+ZuM+8uaQklM0ggbrsITwjD53hL+hHyFs=";
+  cargoHash = "sha256-ed3DTkKEbmAbjYrtWqI9C4DToED4OUEgnEmRiw/DdVM=";
 
   buildInputs = [ openssl ];
   nativeBuildInputs = [ pkg-config ];

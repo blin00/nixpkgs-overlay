@@ -20,7 +20,6 @@ with super;
   sdmon = callPackage (import ./sdmon) {};
   tcllauncher = callPackage (import ./tcllauncher) {};
   tor-monitor = callPackage (import ./tor-monitor) {};
-  yopass = callPackage (import ./yopass) {};
 
   aws-lc-me = super.aws-lc.overrideAttrs (finalAttrs: previousAttrs: {
     version = "5.12.0";
